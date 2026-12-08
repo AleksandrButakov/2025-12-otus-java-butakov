@@ -23,6 +23,10 @@ allprojects {
     val slf4j: String by project
     val logback: String by project
     val reflections: String by project
+    val jsr305: String by project
+    val sockjsClient: String by project
+    val stompWebsocket: String by project
+    val bootstrap: String by project
 
     apply(plugin = "io.spring.dependency-management")
     dependencyManagement {
@@ -36,6 +40,11 @@ allprojects {
             dependency("org.slf4j:slf4j-api:$slf4j")
             dependency("ch.qos.logback:logback-classic:$logback")
             dependency("org.reflections:reflections:$reflections")
+
+            dependency("com.google.code.findbugs:jsr305:$jsr305")
+            dependency("org.webjars:sockjs-client:$sockjsClient")
+            dependency("org.webjars:stomp-websocket:$stompWebsocket")
+            dependency("org.webjars:bootstrap:$bootstrap")
         }
     }
 

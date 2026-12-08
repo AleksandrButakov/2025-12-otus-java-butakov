@@ -40,3 +40,5 @@ pluginManagement {
 }
 include("hw16-queue")
 include("hw17-multiprocess")
+include("hw18-webflux-chat:client-service")
+include("hw18-webflux-chat:datastore-service")
